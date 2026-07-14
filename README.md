@@ -1,3 +1,4 @@
+<img width="684" height="924" alt="d30f7c96-a6da-4951-9df4-a3d6eb2af7ac-1_all_7142" src="https://github.com/user-attachments/assets/14ec6674-3a73-4bcc-a460-6313da14cc10" />
 # Will You Be My Valentine?
 
 Welcome to the "Will You Be My Valentine?" project, a playful and interactive way to ask that special someone the big question this Valentine's Day. Hosted as a GitHub Page, this project offers a unique blend of creativity and technology to make your Valentine's Day proposal unforgettable.
